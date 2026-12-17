@@ -23,9 +23,9 @@
 
 ## About me
 
-Currently, I am an university student (freshman), Class of '30. I graduated **Bustanlik District Specialized School (ITMA)** My focus is on practical tools — Telegram bots, web platforms, and dashboards — that solve actual problems.
+Currently, I am an university student (freshman) at CSPU, Class of '30. I graduated **Bustanlik District Specialized School (ITMA)** My focus is on practical tools — Telegram bots, web platforms, and dashboards — that solve actual problems.
 
-Most of what I know came from building and shipping. I've gone from writing my first bot to deploying multi-feature platforms with PostgreSQL, FastAPI, and CI/CD pipelines on Railway and Render.
+Most of what I know came from building and shipping. I've gone from writing my first bot to deploying multi-feature platforms with PostgreSQL, FastAPI, and CI/CD pipelines on Railway, Render, Cloudflare, and Northflank.
 
 Currently maintaining **[diyorsultanov.uz](https://diyorsultanov.uz)** — a personal website with small tools and news about my recent activities.
 
@@ -61,6 +61,3 @@ Tools        Git  ·  GitHub  ·  Cloudinary  ·  Brevo
 
 
 ![GitHub Streak](https://github-streak-bijay-shre-stha.vercel.app/api/streak-image?username=ss-diyor&theme=default)
-
-
-https://www.gityear.com/wrapped/ss-diyor
